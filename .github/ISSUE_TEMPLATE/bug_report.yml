@@ -7,9 +7,11 @@ body:
     attributes:
       value: |
         Thanks for reporting! The more of the fields below you fill in, the faster the bug can be found.
-        **Logs help most:** open the pause menu, pick the session in the list under **BUG REPORT** (bottom right) and
-        click the square export icon (an arrow into a tray) next to the list. The zip goes to the mod's Saved folder,
-        which opens right away. The mod keeps the last 5 sessions, crashes included. Attach that zip below.
+        **Logs help most:** open the pause menu, click the TFA **Settings** tile, open the **Bug report** tab, pick the
+        session and click **Save zip**. The zip goes to the mod's Saved folder, which opens right away.
+        The mod keeps the last 5 sessions, crashes included, so save it soon. Attach that zip below.
+        After a crash the zip can contain your Windows name.
+        (Before TFA 4.0.0: pause menu, **BUG REPORT** at the bottom right, export icon next to the list.)
 
   - type: input
     id: tfa-version
